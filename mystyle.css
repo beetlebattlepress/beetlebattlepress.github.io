@@ -390,6 +390,7 @@ img.opxdb-gif{
   margin-right: auto;
   margin-top: 2em;
   margin-bottom: 2em;
+  max-width:50%;
 }
 
 .project-page-caption
