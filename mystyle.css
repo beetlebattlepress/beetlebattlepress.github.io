@@ -90,7 +90,7 @@ img{
 }
 
 a:hover{
-  color: #fce500;
+  color: #b3d334;
 }
 
 ul{
@@ -138,7 +138,7 @@ nav {
 
 .active{
   color: black;
-  background-color: #fce500;
+  background-color: #b3d334;
   font-weight: bold;
   font-style: italic;
   text-decoration: none;
